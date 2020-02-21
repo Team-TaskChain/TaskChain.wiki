@@ -13,3 +13,6 @@ https://www.dappuniversity.com/articles/the-ultimate-ethereum-dapp-tutorial
 
 CryptoKitties Reference
 https://medium.com/loom-network/how-to-code-your-own-cryptokitties-style-game-on-ethereum-7c8ac86a4eb3
+
+Good source on solidity
+https://learnxinyminutes.com/docs/solidity/
