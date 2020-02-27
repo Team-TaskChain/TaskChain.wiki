@@ -16,3 +16,6 @@ https://medium.com/loom-network/how-to-code-your-own-cryptokitties-style-game-on
 
 Good source on solidity
 https://learnxinyminutes.com/docs/solidity/
+
+Data Storage with Structs
+https://ethereum.stackexchange.com/questions/13167/are-there-well-solved-and-simple-storage-patterns-for-solidity/13168#13168
