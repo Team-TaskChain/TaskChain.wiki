@@ -19,3 +19,6 @@ https://learnxinyminutes.com/docs/solidity/
 
 Data Storage with Structs
 https://ethereum.stackexchange.com/questions/13167/are-there-well-solved-and-simple-storage-patterns-for-solidity/13168#13168
+
+Calling other contracts
+https://zupzup.org/smart-contract-interaction/
